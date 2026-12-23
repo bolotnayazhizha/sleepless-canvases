@@ -15,3 +15,28 @@
 @media(max-height:540px) and (orientation:landscape){#menu{padding:14px 5vw}.menu-content h1{font-size:clamp(39px,8vw,64px)}.menu-ornament{display:none}.smallrule{margin:10px 0}.menu-btn{padding:8px 14px;margin:3px}.menu-icons{margin-top:5px}.version{margin:6px}.inspectBody{display:grid;grid-template-columns:1.5fr 1fr}.artInner canvas{max-height:calc(100dvh - 110px)}.exposition{padding:10px}#tutorial{bottom:80px;max-width:55vw}.tools{top:7px}#roomLabel{top:7px}#joystick{width:78px;height:78px}#knob{width:32px;height:32px}}
 .dialogClock{font:22px var(--serif);align-self:center;color:#e5cc98;padding:0 6px;white-space:nowrap}.dialogClock.urgent{color:#ed897d}
 @media(max-width:770px){.dialogClock{font-size:15px;padding:0 3px}.dialogHeader h2{font-size:20px}}
+
+/* 0.3: restrained museum typography and direct interaction. */
+.menu-content{width:min(100%,1040px)}
+.menu-content h1{font-family:OldStandard,Georgia,serif;font-size:clamp(34px,6.0vw,89px);font-weight:400;font-variant:normal;text-transform:uppercase;letter-spacing:.045em;line-height:1.04;white-space:nowrap;text-shadow:0 3px 24px #000;max-width:100%}
+.menu-ornament{display:none}
+#readyBtn{position:absolute;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#d6bd86;color:#241b11;border:1px solid #e8d4a9;box-shadow:0 4px 26px #0009;font-weight:650;min-height:44px;white-space:nowrap;padding:11px 20px}
+#readyBtn:active{transform:translate(-50%,1px)}
+#clock.waiting #time{color:#d2c19a}
+.emergency #vignette{background:radial-gradient(ellipse at 50% 45%,transparent 40%,#730b1070 100%)}
+#tourUI{position:absolute;z-index:4;inset:0;pointer-events:none;color:#f1dec0}
+.cinematicBars{position:absolute;inset:0;border-top:clamp(22px,6vh,60px) solid #08090b;border-bottom:clamp(22px,6vh,60px) solid #08090b;pointer-events:none}
+.tourTitle{position:absolute;left:5%;bottom:11%;font:clamp(21px,4vw,36px) var(--serif);text-shadow:0 2px 6px #000}
+#skipTour{position:absolute;right:4%;bottom:11%;pointer-events:auto;background:#18150fcf}
+.curatorLine{font:clamp(22px,4vw,29px)/1.45 var(--serif);min-height:110px}
+.inspect .dialogHeader{gap:10px;justify-content:flex-start}
+.inspect .dialogHeader h2{flex:1}
+.inspectBack{flex:0 0 auto;min-width:42px}
+.inspectBack svg{stroke-width:2}
+.curated{padding:24px 30px;background:#eee3c5;color:#2e291f;font-size:17px}
+.curated h3{font-size:clamp(23px,3vw,34px);line-height:1.1}
+.curated details{border-top:1px solid #aa9670;padding-top:12px;margin:17px 0}
+.curated button{background:#e2d4b4;color:#302719;border-color:#a28b61}
+.curated .pageNav{margin-top:24px}
+@media(max-width:770px){#menu{padding:18px}.menu-content h1{font-size:clamp(21px,6.4vw,49px);letter-spacing:.02em;white-space:nowrap}.menu-content{width:100%}#readyBtn{bottom:calc(155px + env(safe-area-inset-bottom));font-size:14px;padding:9px 13px}#tutorial{bottom:150px}.inspect .dialogHeader h2{font-size:19px}.inspectBack{min-width:34px}.curated{padding:17px;font-size:15px}.tourTitle{bottom:17%}#skipTour{bottom:9%}}
+@media(max-height:540px) and (orientation:landscape){#menu{padding:14px 5vw}.menu-content h1{font-size:clamp(28px,5.9vw,54px)}#readyBtn{bottom:85px}.tourTitle{bottom:13%}#skipTour{bottom:12%}}
